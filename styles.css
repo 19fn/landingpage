@@ -1232,6 +1232,14 @@ footer {
   background: #5f7983;
 }
 
+.bill-meter.is-aws .is-fixed {
+  flex: 98.6;
+}
+
+.bill-meter.is-aws .is-usage {
+  flex: 1.4;
+}
+
 .bill-legend {
   display: flex;
   flex-wrap: wrap;

@@ -1,0 +1,24 @@
+service,usage_type,usage_quantity,unit,cost_usd
+Amazon Route 53,HostedZone,1.000000,HostedZone,0.500000
+Amazon Simple Storage Service,Requests-Tier2,11728.000000,Requests,0.004691
+Amazon Route 53,DNS-Queries,6318.000000,Queries,0.002527
+Amazon Simple Storage Service,Requests-Tier1,10.000000,Requests,0.000050
+Amazon Simple Storage Service,TimedStorage-ByteHrs,0.001129,GB-Month,0.000026
+Amazon CloudFront,CA-DataTransfer-Out-Bytes,0.001672,GB,0.000000
+Amazon CloudFront,CA-Requests-HTTP-Proxy,3.000000,Requests,0.000000
+Amazon CloudFront,CA-Requests-HTTPS-Proxy,1.000000,Requests,0.000000
+Amazon CloudFront,CA-Requests-Tier1,36.000000,Requests,0.000000
+Amazon CloudFront,CA-Requests-Tier2-HTTPS,67.000000,Requests,0.000000
+Amazon CloudFront,EU-DataTransfer-Out-Bytes,0.029001,GB,0.000000
+Amazon CloudFront,EU-Requests-HTTP-Proxy,3.000000,Requests,0.000000
+Amazon CloudFront,EU-Requests-HTTPS-Proxy,96.000000,Requests,0.000000
+Amazon CloudFront,EU-Requests-Tier1,1163.000000,Requests,0.000000
+Amazon CloudFront,EU-Requests-Tier2-HTTPS,19702.000000,Requests,0.000000
+Amazon CloudFront,Executions-CloudFrontFunctions,24576.000000,FunctionExecutions,0.000000
+Amazon CloudFront,US-DataTransfer-Out-Bytes,0.040465,GB,0.000000
+Amazon CloudFront,US-Requests-HTTP-Proxy,9.000000,Requests,0.000000
+Amazon CloudFront,US-Requests-HTTPS-Proxy,67.000000,Requests,0.000000
+Amazon CloudFront,US-Requests-Tier1,330.000000,Requests,0.000000
+Amazon CloudFront,US-Requests-Tier2-HTTPS,4807.000000,Requests,0.000000
+Amazon Route 53,Intra-AWS-DNS-Queries,6008.000000,Queries,0.000000
+Amazon Simple Storage Service,USE1-CloudFront-Out-Bytes,0.033083,GB,0.000000

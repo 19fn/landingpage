@@ -191,7 +191,16 @@
               <a class="bill-link" href="https://github.com/19fn/landingpage/blob/main/docs/cost-analysis/azure/README.md" target="_blank" rel="noreferrer" data-i18n-html="bill-link">Read the cost analysis <span aria-hidden="true">↗</span></a>
             </div>
             <div class="deploy-bill">
-              <div class="bill-figure"><span class="bill-label" data-i18n="bill-label-aws">v2 · AWS · Nov 1–25, 2026</span><strong data-i18n="bill-pending">Measuring</strong><span data-i18n="bill-pending-note">The same 25 days in November, for a like-for-like comparison. Actual cost once the window closes.</span></div>
+              <div class="bill-figure"><span class="bill-label" data-i18n="bill-label-aws">v2 · AWS · Nov 1–25, 2026</span><strong translate="no">$0.51</strong><span data-i18n="bill-aws-note">Actual cost from AWS Cost Explorer. 98% less over the same 25 days.</span></div>
+              <div class="bill-meter is-aws" role="img" aria-label="Route 53 hosted zone: 98.6% of the bill. Storage, DNS queries, and CDN: 1.4%." data-i18n-label="bill-aws-meter-label">
+                <span class="bill-segment is-fixed"></span><span class="bill-segment is-usage"></span>
+              </div>
+              <ul class="bill-legend">
+                <li class="is-fixed"><span data-i18n="bill-aws-fixed">Route 53 hosted zone</span> <strong>98.6%</strong></li>
+                <li class="is-usage"><span data-i18n="bill-aws-usage">Storage, DNS queries, and CDN</span> <strong>1.4%</strong></li>
+              </ul>
+              <p data-i18n="bill-aws-finding">Traffic grew to about 26K requests, and CloudFront's free tier covered all of it. With no CDN base fee, the only real charge left is $0.50 a month for DNS.</p>
+              <a class="bill-link" href="https://github.com/19fn/landingpage/blob/main/docs/cost-analysis/aws/README.md" target="_blank" rel="noreferrer" data-i18n-html="bill-link">Read the cost analysis <span aria-hidden="true">↗</span></a>
             </div>
           </div>
         </div>

@@ -53,9 +53,9 @@ Findings:
 
 Without the Front Door base fee, the Azure footprint would cost about **$0.60/month**.
 
-## AWS comparison (estimate)
+## AWS comparison
 
-The planned AWS stack in `infrastructure/aws/` (S3 + CloudFront + ACM + Route 53) has no fixed CDN fee. At current traffic it's expected to cost about **$0.51/month**: $0.50 for the Route 53 hosted zone, with S3, CloudFront, and ACM within free tiers or under $0.01. That saves about **$35/month, or about $420/year**. Confirm with actual AWS cost for Nov 1–25, 2026, against the $28.72 Azure baseline above.
+The AWS stack in `infrastructure/aws/` (S3 + CloudFront + ACM + Route 53) has no fixed CDN fee. Its actual cost for Nov 1–25, 2026, was **$0.51**, compared with **$28.72** here, while serving about 26.3K requests. That's 98% less, or about **$413/year** saved. See [`../aws/README.md`](../aws/README.md) for the breakdown.
 
 ## Files
 
